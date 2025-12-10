@@ -1,0 +1,5 @@
+[Bb]uild/
+!.vscode/launch.json
+settings.json
+dependencies.lock
+*sdkconfig*
